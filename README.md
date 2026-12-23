@@ -1,108 +1,55 @@
-# 📊 Behavioral Customer Segmentation
+# Behavioral Customer Segmentation
 
+> **Status: learning project / frontend prototype.** This repository explores
+> the idea of behavioral customer segmentation as a multi-page web front end.
+> It is not a production analytics platform, and it does not ship a trained
+> machine-learning model.
 
-## 🧠 AI-Powered Customer Analytics & Intelligent Market Segmentation Platform
+## What this is
 
-Behavioral Customer Segmentation is a next-generation analytics platform designed to help businesses understand customer behavior through AI-powered segmentation, predictive analytics, and interactive visualizations. By combining machine learning, behavioral modeling, customer profiling, and intelligent dashboards, the platform enables organizations to identify valuable customer segments, personalize marketing campaigns, improve customer engagement, and maximize business growth.
+A TanStack Start (React + TypeScript) site that presents the concept and a
+proposed approach for behavioral customer segmentation. The app is organized
+into pages covering topics such as the dataset, features, pipeline, plan,
+prompts, stack, decision notes, interview preparation, and a checklist
+(see `src/routes/`).
 
-Inspired by enterprise analytics platforms such as Salesforce, Adobe Analytics, Google Analytics, and HubSpot, Behavioral Customer Segmentation delivers scalable customer intelligence with modern dashboards, actionable insights, and data-driven decision support.
+## What it does not do
 
----
+Based on the code in this repository:
 
-<img width="1887" height="920" alt="Image" src="https://github.com/user-attachments/assets/8d59446b-82be-4621-ac98-1b56ec2d7277" />
+- No machine-learning model is trained or served here — there is no ML
+  library, Python service, or model artifact in the repo.
+- There is no customer database, data-ingestion pipeline, or connection to
+  real customer data; any figures shown in the UI should be treated as
+  illustrative/example content, not live metrics.
+- Features such as churn prediction, customer lifetime value, predictive
+  segmentation, sales forecasting, and product recommendations are **not
+  implemented**; where they are mentioned, they are part of the concept /
+  plan being explored, not working functionality.
 
+## Tech stack (as in `package.json`)
 
-# ✨ Features
+- React 19 + TypeScript
+- TanStack Start / TanStack Router / TanStack Query
+- Vite
+- Tailwind CSS 4
+- Radix UI components (shadcn-style, see `components.json`), Lucide icons
+- Recharts (charting library available to the UI)
 
-## 👥 Customer Intelligence
+## Run locally
 
-* Behavioral Analysis
-* Customer Segmentation
-* Purchase Pattern Detection
-* Customer Profiling
-* Retention Analysis
-* Churn Prediction
-* Customer Lifetime Value
-* Audience Discovery
+```bash
+npm install
+npm run dev
+```
 
----
+Other scripts defined in `package.json`: `npm run build`,
+`npm run build:dev`, `npm run preview`, `npm run lint`, `npm run format`.
 
-## 🤖 AI Analytics Engine
+## Limitations
 
-### Machine Learning
-
-* Predictive Segmentation
-* Classification Models
-* Clustering Algorithms
-* Customer Scoring
-* Feature Engineering
-* Pattern Recognition
-* Explainable AI
-* Model Optimization
-
-### Business Insights
-
-* Customer Trends
-* Marketing Intelligence
-* Sales Forecasting
-* Campaign Performance
-* Product Recommendations
-* Decision Support
-* Performance Metrics
-* Growth Analytics
-
----
-
-## 📊 Interactive Dashboard
-
-* Executive Analytics Dashboard
-* Customer Insights
-* Segmentation Charts
-* Interactive Visualizations
-* KPI Monitoring
-* Real-Time Metrics
-* Business Reports
-* Data Exploration
-
----
-
-## 🚀 Technology Stack
-
-### Frontend
-
-* React.js
-* TypeScript
-* Tailwind CSS
-* TanStack Start
-
-### AI & Analytics
-
-* Machine Learning
-* Predictive Analytics
-* Customer Intelligence
-* Data Visualization
-
----
-
-# 🎯 Highlights
-
-* 📊 AI-Powered Customer Segmentation
-* 👥 Intelligent Behavioral Analytics
-* 🤖 Predictive Customer Insights
-* 📈 Interactive Business Dashboard
-* ⚡ High-Performance Analytics
-* ☁️ Modern Scalable Architecture
-
----
-
-
-
-## 🌟 Vision
-
-
-Behavioral Customer Segmentation empowers organizations to transform customer data into actionable business intelligence through AI-powered analytics, predictive segmentation, and interactive dashboards, enabling personalized customer experiences and smarter data-driven decision-making.
-
-
-## Check out : 
-
-   https://behavioral-customer-segmentation.lovable.app/
+- Frontend-only prototype; no backend API, authentication, or persistence.
+- No real dataset or validated segmentation results, so no accuracy or
+  business-impact claims can be made from this repo.
+- Built as a learning/portfolio exploration of the segmentation concept and
+  of the TanStack Start stack.
